@@ -6,3 +6,18 @@
 
 sv:
   page_number: "Sida %{pageNumber}"
+  theme_metadata:
+    settings:
+      number_of_topics: Visa högst 5 ämnen vid den största skärmbredden
+      max_number_of_topics: Maximalt antal utvalda ämnen. Om värdet är större än number_of_topics visas pilar som du kan använda för att bläddra mellan ämnena.
+      pages_loop: Om sidnumrering är aktiverad (max_number_of_topics > number_of_topics) börjar visningen om från första sidan när den sista har nåtts.
+      hide_featured_tag: När det här alternativet är aktiverat döljs den eller de utvalda taggarna ovan för användare som inte ingår i personalen när de visar ämnen. Personal kan fortfarande se dem.
+      show_on: top_menu syftar på sidorna som anges i inställningen för <a href="%{base_path}/admin/site_settings/category/all_results?filter=top_menu">toppmenyn</a>
+      make_collapsible: Gör hela komponenten fällbar
+      show_title: visar texten nedan (rubriken visas alltid när inställningen make_collapsible är aktiverad)
+      sort_by_created: Inaktivera om ämnena ska sorteras efter senaste aktivitet
+      show_all_always: Som standard minskar antalet visade ämnen med skärmens bredd, till 1 på mobil. Markera det här alternativet om alla ämnen ska visas oavsett skärmbredd.
+      hide_closed_topics: Dölj stängda ämnen i listan över utvalda ämnen
+      always_link_to_first_post: Länka alltid till ämnets första inlägg, även om det redan har lästs
+      mobile_style: Om <code>show_all_always</code> är markerat visas ämnena som standard i en vågrät rullningslist. På mindre skärmar kan du ändra detta och välja att visa dem staplade under 600px.
+      featured_content_position: Avancerad temautveckling&colon; ändrar var komponenten infogas i sidmallen
